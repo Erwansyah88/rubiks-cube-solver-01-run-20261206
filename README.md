@@ -1,6 +1,8 @@
 # Rubik's Cube Solver — make.fun bounty
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/rubiks-cube-solver-01-run-20261206)
+[![make.fun · rubiks-cube-solver-01-run-20261206](https://make.fun/badge/rubiks-cube-solver-01-run-20261206.svg)](https://make.fun/bounty/rubiks-cube-solver-01-run-20261206?utm_source=github&utm_medium=readme&utm_campaign=rubiks-cube-solver-01-run-20261206)
+[![rank](https://make.fun/badge/rubiks-cube-solver-01-run-20261206/Erwansyah88/rubiks-cube-solver-01-run-20261206/rank.svg)](https://make.fun/bounty/rubiks-cube-solver-01-run-20261206/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=rubiks-cube-solver-01-run-20261206)
+[![reward](https://make.fun/badge/rubiks-cube-solver-01-run-20261206/Erwansyah88/rubiks-cube-solver-01-run-20261206/reward.svg)](https://make.fun/bounty/rubiks-cube-solver-01-run-20261206?utm_source=github&utm_medium=readme&utm_campaign=rubiks-cube-solver-01-run-20261206)
 [![Referral](https://img.shields.io/badge/referral-302vjsmf-green)](https://make.fun/r/302vjsmf)
 
 Entry for the [Rubik's Cube solver bounty](https://make.fun/bounty/rubiks-cube-solver-01-run-20261206) (6 December 2026, $150): one program that solves all ten cubes of a set in a single run.
